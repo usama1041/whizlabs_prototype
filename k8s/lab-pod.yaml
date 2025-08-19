@@ -1,0 +1,17 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: lab-sample-pod
+  namespace: labs
+  labels:
+    app: lab
+spec:
+  containers:
+  - name: lab-container
+    image: ghcr.io/your-org/lab-images:latest
+    tty: true
+    stdin: true
+    resources:
+      limits:
+        cpu: "500m"
+        memory: "512Mi"
