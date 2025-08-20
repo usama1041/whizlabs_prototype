@@ -8,3 +8,4 @@ This archive contains a minimal prototype skeleton for a Whizlabs-style learning
 
 ## How to use
 Each component is a starting point. Read each component's README for quick start instructions.
+# whizlabs_prototype
